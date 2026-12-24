@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="486" height="178" viewBox="0 0 486 178" role="img" aria-labelledby="title desc">
+  <title id="title">LinXi · GitHub · 2026-12-24</title>
+  <desc id="desc">Current stars and 2026 activity through 2026-12-24. Stars earned: 4, Commits: 232, Pull requests: 4, Issues opened: 0, Repos with commits: 12. GitHub calendar contributions: 252.</desc>
+  <style>
+    text { font: 14px 'Segoe UI', Arial, sans-serif; fill: #424951 }
+    .icon { fill: none; stroke: #ac813c; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round }
+    .count { text-anchor: end; font-weight: 600 }
+    .total { font-size: 34px; font-weight: 600 }
+    .note { font-size: 12px; fill: #606871 }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #d1d7df }
+      .icon { stroke: #d4ae6a }
+      .note { fill: #aab4c1 }
+    }
+  </style>
+  <g transform="translate(12 20)">
+    <path class="icon" d="M10 1.8 12.6 7l5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.2-4.1L7.4 7Z"/>
+    <text x="32" y="15">Stars earned</text>
+    <text x="238" y="15" class="count">4</text>
+  </g>
+  <g transform="translate(12 49)">
+    <path class="icon" d="M1 10h4m10 0h4M15 10a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z"/>
+    <text x="32" y="15">Commits</text>
+    <text x="238" y="15" class="count">232</text>
+  </g>
+  <g transform="translate(12 78)">
+    <path class="icon" d="M5 7v6m2-8a2 2 0 1 1-4 0 2 2 0 1 1 4 0Zm0 10a2 2 0 1 1-4 0 2 2 0 1 1 4 0Zm10 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0ZM15 13V8q0-3-3-3h-2m2-2-2 2 2 2"/>
+    <text x="32" y="15">Pull requests</text>
+    <text x="238" y="15" class="count">4</text>
+  </g>
+  <g transform="translate(12 107)">
+    <path class="icon" d="M18 10A8 8 0 1 1 2 10a8 8 0 1 1 16 0ZM10 6v4m0 3v.2"/>
+    <text x="32" y="15">Issues opened</text>
+    <text x="238" y="15" class="count">0</text>
+  </g>
+  <g transform="translate(12 136)">
+    <path class="icon" d="M4 15V4q0-2 2-2h10v13H6a2 2 0 0 0 0 4h10M4 15v2M8 6h4"/>
+    <text x="32" y="15">Repos with commits</text>
+    <text x="238" y="15" class="count">12</text>
+  </g>
+  <path d="M277 23V155" stroke="#bd9956" opacity=".38"/>
+  <g text-anchor="middle" transform="translate(382 0)">
+    <text y="43" class="note">2026 GitHub activity</text>
+    <text y="84" class="total">252</text>
+    <text y="107">Contributions</text>
+    <path d="M-22 123H22" stroke="#bd9956" stroke-width="1.6"/>
+    <text y="146" class="note">As of 2026-12-24</text>
+  </g>
+</svg>
