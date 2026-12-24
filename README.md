@@ -35,8 +35,8 @@ Most of my projects start with a question. Can I look up a word without losing m
 ## Tech Stack
 
 <p align="center">
-  <img src="assets/languages.svg" width="340" alt="C,C++, Python, JavaScript, TypeScript, OpenCV,Pytorch">
-  <img src="assets/tools.svg" width="340" alt="HTML, CSS, Linux, Git, GitHub">
+  <img src="assets/languages.svg" width="396" alt="C, C++, Python, JavaScript, TypeScript, OpenCV">
+  <img src="assets/tools.svg" width="396" alt="PyTorch, HTML, CSS, Linux, Git, GitHub">
 </p>
 
 ## GitHub
