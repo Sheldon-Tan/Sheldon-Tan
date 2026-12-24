@@ -1,29 +1,60 @@
-# Hi, I’m LinXi
-
 <p align="center">
-  <a href="https://tansheldon.com/"><img alt="web · tansheldon.com" src="https://img.shields.io/badge/web-tansheldon.com-006D77"></a>
-  <a href="https://github.com/Sheldon-Tan/PaperLex"><img alt="Python · PaperLex" src="https://img.shields.io/badge/Python-PaperLex-3776AB"></a>
-  <a href="https://github.com/Sheldon-Tan/JupiterFlow"><img alt="WebGL · JupiterFlow" src="https://img.shields.io/badge/WebGL-JupiterFlow-A45223"></a>
-  <a href="https://tansheldon.com/difficult-last-card/"><img alt="play · TheLastCard" src="https://img.shields.io/badge/play-TheLastCard-7C3AED"></a>
+  <a href="https://tansheldon.com/"><img src="assets/linxi.svg" width="100%" alt="LinXi · Computer Vision · Graphics · Developer Tools"></a>
 </p>
 
-I’m a student at Beijing University of Posts and Telecommunications. I made a dictionary to keep my place while reading papers, and a card game to see how long it really takes to finish a collection.
+<p align="center">
+  <a href="https://github.com/Sheldon-Tan/PaperLex"><img src="https://img.shields.io/badge/Python-Tools-0E7490?style=flat-square" alt="Python Tools · PaperLex"></a>
+  <a href="https://github.com/Sheldon-Tan/JupiterFlow"><img src="https://img.shields.io/badge/WebGL-Graphics-2563EB?style=flat-square" alt="WebGL Graphics · JupiterFlow"></a>
+  <a href="https://github.com/Sheldon-Tan/GestureDash"><img src="https://img.shields.io/badge/OpenCV-Vision-526785?style=flat-square" alt="OpenCV Vision · GestureDash"></a>
+</p>
 
-[Personal site](https://tansheldon.com/) · [简体中文](README.zh-CN.md)
+<p align="center">
+  <a href="https://tansheldon.com/">Personal website</a> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-## What happens when you’re one card short?
+## About Me
 
-With 20 equally likely cards, collecting the first 19 takes about **52 draws** on average. The last one alone takes **20 more**. I built [**TheLastCard**](https://github.com/Sheldon-Tan/TheLastCard) so you can open packs, change the odds and compare your luck with 2,000 simulated collectors.
+Hi, I’m **LinXi**, a student at **Beijing University of Posts and Telecommunications**.
 
-**[Try it in your browser ↗](https://tansheldon.com/difficult-last-card/)** · Chinese interface · [English walkthrough](https://github.com/Sheldon-Tan/TheLastCard#readme)
+Most of my projects start with a question. Can I look up a word without losing my place in a paper? How long does it really take to collect the last card in a set?
 
-## Projects you can use
+Here’s what I’ve been exploring lately.
 
-| Project | What you can do | Start here |
-| --- | --- | --- |
-| [**PaperLex**](https://github.com/Sheldon-Tan/PaperLex) | Select an English term in a PDF, press **F8** for a Chinese definition and save it to Excel. | [Windows download](https://github.com/Sheldon-Tan/PaperLex/releases/latest) |
-| [**JupiterFlow**](https://github.com/Sheldon-Tan/JupiterFlow) | Watch Jupiter rotate behind your desktop icons, rendered in WebGL 2 from NASA imagery. | [Windows setup](https://github.com/Sheldon-Tan/JupiterFlow#quick-start) |
-| [**GestureDash**](https://github.com/Sheldon-Tan/GestureDash) | Point up to jump and close your fist to stop. A webcam tracks your hand with MediaPipe. | [Play from source](https://github.com/Sheldon-Tan/GestureDash#quick-start) |
-| [**HarmonyDiary**](https://github.com/Sheldon-Tan/HarmonyDiary) | Trace a diary entry through two ArkUI pages, from adding a tag to finding it in search. | [Explore the code](https://github.com/Sheldon-Tan/HarmonyDiary#code-tour) |
+- Hand tracking and gesture controls with a webcam
+- Real-time graphics with WebGL and GLSL
+- Small desktop tools for reading and studying
 
-If you try one, I’d love to hear what worked and where you got stuck. Open an issue in that project in English or Chinese.
+## Selected Projects
+
+### Tools & Applications
+
+- **[PaperLex](https://github.com/Sheldon-Tan/PaperLex)** · [Download for Windows](https://github.com/Sheldon-Tan/PaperLex/releases/latest)<br>
+  Select a term in a PDF and press **F8** for a Chinese definition. Save it to an Excel vocabulary list.
+
+- **[HarmonyDiary](https://github.com/Sheldon-Tan/HarmonyDiary)** · [Explore the ArkTS source](https://github.com/Sheldon-Tan/HarmonyDiary/tree/main/entry/src/main/ets/pages)<br>
+  A two-page OpenHarmony diary that shows how ArkUI shares entries, moods and tags between views.
+
+### Graphics & Interactive Experiments
+
+- **[TheLastCard](https://github.com/Sheldon-Tan/TheLastCard)** · [Play in your browser](https://tansheldon.com/difficult-last-card/)<br>
+  With 20 equally likely cards, the last one alone takes 20 draws on average. Try beating 2,000 simulated collectors.
+
+- **[JupiterFlow](https://github.com/Sheldon-Tan/JupiterFlow)** · [Windows setup](https://github.com/Sheldon-Tan/JupiterFlow#quick-start)<br>
+  A WebGL wallpaper that brings NASA maps to life with rotating cloud bands and drifting vortices.
+
+- **[GestureDash](https://github.com/Sheldon-Tan/GestureDash)** · [Run the game](https://github.com/Sheldon-Tan/GestureDash#quick-start)<br>
+  A webcam-controlled runner built with MediaPipe and Pygame. Point up to jump and make a fist to stop.
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css,opencv,linux,git,github&amp;theme=dark" width="520" alt="C++, Python, JavaScript, TypeScript, HTML, CSS, OpenCV, Linux, Git, GitHub">
+</p>
+
+## GitHub
+
+<p align="center">
+  <a href="https://github.com/Sheldon-Tan?tab=repositories"><img src="https://streak-stats.demolab.com?user=Sheldon-Tan&amp;theme=transparent&amp;hide_border=true&amp;ring=138899&amp;fire=138899&amp;currStreakLabel=138899&amp;currStreakNum=138899&amp;sideNums=337DCC&amp;sideLabels=337DCC&amp;dates=77889A" width="495" alt="GitHub contributions, current streak and longest streak"></a>
+</p>
+
+<p align="center"><i>Some questions are worth a little code.</i></p>
