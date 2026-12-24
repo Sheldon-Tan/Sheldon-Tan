@@ -1,19 +1,13 @@
 <p align="center">
   <a href="https://tansheldon.com/">
     <picture>
-      <source media="(max-width: 560px)" srcset="assets/linxi-small.svg">
-      <img src="assets/linxi.svg" width="100%" alt="LinXi · Computer Vision · High Performance Computing">
+      <source media="(max-width: 560px)" srcset="assets/linxi-small-compact.svg">
+      <img src="assets/linxi-compact.svg" width="100%" alt="LinXi · Computer Vision · High Performance Computing">
     </picture>
-  </a>
-</p>
-
-<p align="center">
+  </a><br>
   <a href="https://github.com/Sheldon-Tan/PaperLex"><img src="assets/paperlex.svg" alt="PaperLex"></a>
   <a href="https://github.com/Sheldon-Tan/JupiterFlow"><img src="assets/jupiterflow.svg" alt="JupiterFlow"></a>
-  <a href="https://github.com/Sheldon-Tan/GestureDash"><img src="assets/gesturedash.svg" alt="GestureDash"></a>
-</p>
-
-<p align="center">
+  <a href="https://github.com/Sheldon-Tan/GestureDash"><img src="assets/gesturedash.svg" alt="GestureDash"></a><br>
   <a href="https://tansheldon.com/">个人网站</a> &nbsp;·&nbsp; <a href="README.md">English</a>
 </p>
 
