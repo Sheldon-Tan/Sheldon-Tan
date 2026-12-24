@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tansheldon.com/"><img src="assets/linxi.svg" width="100%" alt="LinXi · Computer Vision · Graphics · Developer Tools"></a>
+  <a href="https://tansheldon.com/"><img src="assets/linxi-gold.svg" width="100%" alt="LinXi · Computer Vision · High Performance Computing"></a>
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@
 ## GitHub
 
 <p align="center">
-  <a href="https://github.com/Sheldon-Tan?tab=repositories"><img src="https://streak-stats.demolab.com?user=Sheldon-Tan&amp;theme=transparent&amp;hide_border=true&amp;ring=138899&amp;fire=138899&amp;currStreakLabel=138899&amp;currStreakNum=138899&amp;sideNums=337DCC&amp;sideLabels=337DCC&amp;dates=77889A" width="495" alt="GitHub 累计贡献、当前连续贡献天数和最长纪录"></a>
+  <a href="https://github.com/Sheldon-Tan?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" width="467" alt="LinXi 的 GitHub 统计，包括 Star、提交、PR、Issue 和参与的仓库"></a>
 </p>
 
 <p align="center"><i>有些问题，写个小程序试试就知道了。</i></p>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="228" viewBox="0 0 1200 228" role="img" aria-labelledby="title subtitle">
+  <title id="title">LinXi</title>
+  <desc id="subtitle">Computer Vision · High Performance Computing</desc>
+  <defs>
+    <linearGradient id="gold" x2="1" y2=".25">
+      <stop stop-color="#af812e"/>
+      <stop offset=".38" stop-color="#dabb70"/>
+      <stop offset=".72" stop-color="#bc913d"/>
+      <stop offset="1" stop-color="#ebd49a"/>
+    </linearGradient>
+    <g id="lines" fill="none" stroke="url(#gold)" stroke-width="1.8">
+      <path d="M-8 62C144 64 135 222 345 237"/>
+      <path d="M-8 87C144 82 152 231 378 237" opacity=".8"/>
+      <path d="M-8 121C141 103 179 234 415 236" opacity=".65"/>
+      <path d="M-8 166C117 130 220 232 463 236" opacity=".5"/>
+    </g>
+  </defs>
+  <rect width="1200" height="228" fill="white"/>
+  <use href="#lines"/>
+  <use href="#lines" transform="rotate(180 600 114)"/>
+  <g text-anchor="middle">
+    <text x="600" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="88" letter-spacing="2" fill="#342d21">LinXi</text>
+    <text x="600" y="169" font-family="'Segoe UI', Arial, sans-serif" font-size="26" font-weight="500" letter-spacing=".7" fill="#806128">Computer Vision · High Performance Computing</text>
+  </g>
+</svg>

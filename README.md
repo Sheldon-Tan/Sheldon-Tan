@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tansheldon.com/"><img src="assets/linxi.svg" width="100%" alt="LinXi · Computer Vision · Graphics · Developer Tools"></a>
+  <a href="https://tansheldon.com/"><img src="assets/linxi-gold.svg" width="100%" alt="LinXi · Computer Vision · High Performance Computing"></a>
 </p>
 
 <p align="center">
@@ -41,7 +41,7 @@ Here’s what I’ve been exploring lately.
 ## GitHub
 
 <p align="center">
-  <a href="https://github.com/Sheldon-Tan?tab=repositories"><img src="https://streak-stats.demolab.com?user=Sheldon-Tan&amp;theme=transparent&amp;hide_border=true&amp;ring=138899&amp;fire=138899&amp;currStreakLabel=138899&amp;currStreakNum=138899&amp;sideNums=337DCC&amp;sideLabels=337DCC&amp;dates=77889A" width="495" alt="GitHub contributions, current streak and longest streak"></a>
+  <a href="https://github.com/Sheldon-Tan?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" width="467" alt="LinXi’s GitHub stats including stars, commits, pull requests, issues and repositories contributed to"></a>
 </p>
 
 <p align="center"><i>Some questions are worth a little code.</i></p>
