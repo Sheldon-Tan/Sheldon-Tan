@@ -42,11 +42,8 @@ Most of my projects start with a question. Can I look up a word without losing m
 ## GitHub
 
 <p align="center">
-  <a href="https://github.com/Sheldon-Tan?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=00000000&amp;text_color=D1D7DF&amp;icon_color=D4AE6A&amp;ring_color=D4AE6A&amp;disable_animations=true">
-      <img src="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=00000000&amp;text_color=424951&amp;icon_color=AF853E&amp;ring_color=AF853E&amp;disable_animations=true" width="467" alt="LinXi’s GitHub stats including stars, commits, pull requests, issues and repositories contributed to">
-    </picture>
+  <a href="https://github.com/Sheldon-Tan?tab=overview">
+    <img src="assets/github-stats.svg" width="486" alt="LinXi’s GitHub stats including this year’s public and private commits and calendar contributions">
   </a>
 </p>
 
