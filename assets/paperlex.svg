@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 91 30" width="91" height="30" role="img" aria-label="PaperLex">
+  <style>
+    text { fill: #39414b; font: 600 13px 'Segoe UI', Arial, sans-serif }
+    g { stroke: #a57a36 }
+    @media (prefers-color-scheme: dark) { text { fill: #d5dbe3 } g { stroke: #d4ae6a } }
+  </style>
+  <g transform="translate(3 5)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 5C7 3 4.5 3 1.5 3.5V16C4.5 15.5 7 15.5 10 17.5C13 15.5 15.5 15.5 18.5 16V3.5C15.5 3 13 3 10 5ZM10 5V17.5"/>
+  </g>
+  <text x="29" y="19.5">PaperLex</text>
+</svg>

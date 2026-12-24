@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 101 30" width="101" height="30" role="img" aria-label="JupiterFlow">
+  <style>
+    text { fill: #39414b; font: 600 13px 'Segoe UI', Arial, sans-serif }
+    g { stroke: #a57a36 }
+    @media (prefers-color-scheme: dark) { text { fill: #d5dbe3 } g { stroke: #d4ae6a } }
+  </style>
+  <g transform="translate(3 5)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 6L10 1.7L19 6L10 10.3ZM1 10L10 14.3L19 10M1 14L10 18.3L19 14"/>
+  </g>
+  <text x="29" y="19.5">JupiterFlow</text>
+</svg>

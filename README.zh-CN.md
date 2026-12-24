@@ -1,15 +1,20 @@
 <p align="center">
-  <a href="https://tansheldon.com/"><img src="assets/linxi-gold.svg" width="100%" alt="LinXi · Computer Vision · High Performance Computing"></a>
+  <a href="https://tansheldon.com/">
+    <picture>
+      <source media="(max-width: 560px)" srcset="assets/linxi-small.svg">
+      <img src="assets/linxi.svg" width="100%" alt="LinXi · Computer Vision · High Performance Computing">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sheldon-Tan/PaperLex"><img src="https://img.shields.io/badge/Python-Tools-0E7490?style=flat-square" alt="Python Tools · PaperLex"></a>
-  <a href="https://github.com/Sheldon-Tan/JupiterFlow"><img src="https://img.shields.io/badge/WebGL-Graphics-2563EB?style=flat-square" alt="WebGL Graphics · JupiterFlow"></a>
-  <a href="https://github.com/Sheldon-Tan/GestureDash"><img src="https://img.shields.io/badge/OpenCV-Vision-526785?style=flat-square" alt="OpenCV Vision · GestureDash"></a>
+  <a href="https://github.com/Sheldon-Tan/PaperLex"><img src="assets/paperlex.svg" alt="PaperLex"></a>
+  <a href="https://github.com/Sheldon-Tan/JupiterFlow"><img src="assets/jupiterflow.svg" alt="JupiterFlow"></a>
+  <a href="https://github.com/Sheldon-Tan/GestureDash"><img src="assets/gesturedash.svg" alt="GestureDash"></a>
 </p>
 
 <p align="center">
-  <a href="https://tansheldon.com/">个人网站</a> · <a href="README.md">English</a>
+  <a href="https://tansheldon.com/">个人网站</a> &nbsp;·&nbsp; <a href="README.md">English</a>
 </p>
 
 ## 关于我
@@ -17,8 +22,6 @@
 你好，我是 **LinXi**，目前在**北京邮电大学**读书。
 
 我做项目，往往是因为碰到了一个小问题。读论文查生词，能不能不用切出 PDF？集卡只差最后一张时，平均还要抽多少次？
-
-最近我在探索这几个方向。
 
 - 用普通摄像头追踪手部动作，让手势控制游戏
 - 用 WebGL 和 GLSL 实时渲染云带与气流
@@ -48,13 +51,19 @@
 ## 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css,opencv,linux,git,github&amp;theme=dark" width="520" alt="C++, Python, JavaScript, TypeScript, HTML, CSS, OpenCV, Linux, Git, GitHub">
+  <img src="assets/languages.svg" width="340" alt="C++, Python, JavaScript, TypeScript, OpenCV">
+  <img src="assets/tools.svg" width="340" alt="HTML, CSS, Linux, Git, GitHub">
 </p>
 
 ## GitHub
 
 <p align="center">
-  <a href="https://github.com/Sheldon-Tan?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" width="467" alt="LinXi 的 GitHub 统计，包括 Star、提交、PR、Issue 和参与的仓库"></a>
+  <a href="https://github.com/Sheldon-Tan?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=00000000&amp;text_color=D1D7DF&amp;icon_color=D4AE6A&amp;ring_color=D4AE6A&amp;disable_animations=true">
+      <img src="https://github-readme-stats.vercel.app/api?username=Sheldon-Tan&amp;show_icons=true&amp;hide_border=true&amp;hide_title=true&amp;rank_icon=github&amp;bg_color=00000000&amp;text_color=424951&amp;icon_color=AF853E&amp;ring_color=AF853E&amp;disable_animations=true" width="467" alt="LinXi 的 GitHub 统计，包括 Star、提交、PR、Issue 和参与的仓库">
+    </picture>
+  </a>
 </p>
 
 <p align="center"><i>有些问题，写个小程序试试就知道了。</i></p>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" height="196" role="img" aria-labelledby="name focus">
+  <title id="name">LinXi</title>
+  <desc id="focus">Computer Vision · High Performance Computing</desc>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle }
+    .name { fill: #252b33; font-size: 76px; font-weight: 600; letter-spacing: -2px }
+    .focus { fill: #515966; font-size: 26px; font-weight: 400; letter-spacing: .5px }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f0f3f6 }
+      .focus { fill: #c4cbd4 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="gold">
+      <stop stop-color="#c29750" stop-opacity=".32"/>
+      <stop offset=".42" stop-color="#b18841"/>
+      <stop offset="1" stop-color="#dcb773" stop-opacity="0"/>
+    </linearGradient>
+    <g id="lines" fill="none" stroke="url(#gold)" stroke-width="1.8">
+      <path d="M0 40C114 40 150 146 314 146"/>
+      <path d="M0 70C125 70 148 118 314 118" opacity=".76"/>
+      <path d="M0 130C123 130 153 66 314 66" opacity=".75"/>
+    </g>
+  </defs>
+  <use href="#lines" transform="scale(.86 1)"/>
+  <use href="#lines" transform="translate(1200 0) scale(-.86 1)"/>
+  <text class="name" x="600" y="96">LinXi</text>
+  <text class="focus" x="600" y="151">Computer Vision<tspan fill="#b28946">  ·  </tspan>High Performance Computing</text>
+</svg>
