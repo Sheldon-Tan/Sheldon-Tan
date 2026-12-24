@@ -1,4 +1,4 @@
-# 你好，我是 LinXi 🌹
+# 你好，我是 LinXi
 
 <p align="center">
   <a href="https://tansheldon.com/"><img alt="web · tansheldon.com" src="https://img.shields.io/badge/web-tansheldon.com-006D77"></a>
@@ -7,13 +7,9 @@
   <a href="https://tansheldon.com/difficult-last-card/"><img alt="play · The Last Card" src="https://img.shields.io/badge/play-The%20Last%20Card-7C3AED"></a>
 </p>
 
-<a href="https://github.com/Sheldon-Tan/jupiter-wallpaper"><img align="right" width="136" src="https://raw.githubusercontent.com/Sheldon-Tan/jupiter-wallpaper/master/previews/demo_live_weather.gif" alt="木星动态壁纸早期演示"></a>
-
 我在北京邮电大学读书。读论文遇到生词，我做了一个按 F8 就能查词的悬浮窗。好奇抽卡为什么总差最后一张，我把概率课上的问题做成了可以亲手试的网页。
 
 [个人网站](https://tansheldon.com/) · [English](README.md)
-
-<br clear="right">
 
 ## 最后一张卡，值得等多久？
 

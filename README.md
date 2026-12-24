@@ -1,4 +1,4 @@
-# Hi, I’m LinXi 🌹
+# Hi, I’m LinXi
 
 <p align="center">
   <a href="https://tansheldon.com/"><img alt="web · tansheldon.com" src="https://img.shields.io/badge/web-tansheldon.com-006D77"></a>
@@ -7,13 +7,9 @@
   <a href="https://tansheldon.com/difficult-last-card/"><img alt="play · The Last Card" src="https://img.shields.io/badge/play-The%20Last%20Card-7C3AED"></a>
 </p>
 
-<a href="https://github.com/Sheldon-Tan/jupiter-wallpaper"><img align="right" width="136" src="https://raw.githubusercontent.com/Sheldon-Tan/jupiter-wallpaper/master/previews/demo_live_weather.gif" alt="Early animation from my Jupiter wallpaper project"></a>
-
 I’m a student at Beijing University of Posts and Telecommunications. I made a dictionary to keep my place while reading papers, and a card game to see how long it really takes to finish a collection.
 
 [Personal site](https://tansheldon.com/) · [简体中文](README.zh-CN.md)
-
-<br clear="right">
 
 ## What happens when you’re one card short?
 
