@@ -51,8 +51,8 @@
 ## 技术栈
 
 <p align="center">
-  <img src="assets/languages.svg" width="396" alt="C, C++, Python, JavaScript, TypeScript, OpenCV">
-  <img src="assets/tools.svg" width="396" alt="PyTorch, HTML, CSS, Linux, Git, GitHub">
+  <img src="assets/vision-stack.svg" width="340" alt="C, C++, Python, PyTorch, OpenCV">
+  <img src="assets/web-stack.svg" width="340" alt="JavaScript, HTML, CSS, Linux, Git">
 </p>
 
 ## GitHub
