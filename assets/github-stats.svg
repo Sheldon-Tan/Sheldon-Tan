@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="486" height="178" viewBox="0 0 486 178" role="img" aria-labelledby="title desc">
-  <title id="title">LinXi · GitHub · 2026-12-28</title>
-  <desc id="desc">Current stars and 2026 activity through 2026-12-28. Stars earned: 4, Commits: 258, Pull requests: 4, Issues opened: 0, Repos with commits: 12. GitHub calendar contributions: 277.</desc>
+  <title id="title">LinXi · GitHub · 2026-12-29</title>
+  <desc id="desc">Current stars and 2026 activity through 2026-12-29. Stars earned: 5, Commits: 258, Pull requests: 4, Issues opened: 0, Repos with commits: 12. GitHub calendar contributions: 277.</desc>
   <style>
     text { font: 14px 'Segoe UI', Arial, sans-serif; fill: #424951 }
     .icon { fill: none; stroke: #ac813c; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round }
@@ -16,7 +16,7 @@
   <g transform="translate(12 20)">
     <path class="icon" d="M10 1.8 12.6 7l5.8.8-4.2 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.2-4.1L7.4 7Z"/>
     <text x="32" y="15">Stars earned</text>
-    <text x="238" y="15" class="count">4</text>
+    <text x="238" y="15" class="count">5</text>
   </g>
   <g transform="translate(12 49)">
     <path class="icon" d="M1 10h4m10 0h4M15 10a5 5 0 1 1-10 0 5 5 0 1 1 10 0Z"/>
@@ -44,6 +44,6 @@
     <text y="84" class="total">277</text>
     <text y="107">Contributions</text>
     <path d="M-22 123H22" stroke="#bd9956" stroke-width="1.6"/>
-    <text y="146" class="note">As of 2026-12-28</text>
+    <text y="146" class="note">As of 2026-12-29</text>
   </g>
 </svg>
